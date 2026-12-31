@@ -1,16 +1,6 @@
 owner: distrochooser # GitHub username
 repo: status # GitHub repository name
 sites: # List of endpoints to track
-  - name: Distrochooser 5 Frontend
-    url: https://old.distrochooser.de
-    icon: https://old.distrochooser.de/icon.svg
-    maxResponseTime: 1500
-  - name: Distrochooser 5 Backend
-    url: https://waldorf5.distrochooser.de/
-    icon: https://old.distrochooser.de/icon.svg
-    expectedStatusCodes:
-      - 404  
-    maxResponseTime: 1500
   - name: Distrochooser 6 Frontend
     url: https://distrochooser.de
     icon: https://assets6.distrochooser.de/icon.svg
